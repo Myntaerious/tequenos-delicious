@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalle Pedido #0025</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .detail-container { max-width: 800px; margin: 3rem auto; padding: 0 5%; }
+        .order-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #eee; padding-bottom: 20px; margin-bottom: 20px; }
+        .status-badge { background: #fff3cd; color: #856404; padding: 5px 15px; border-radius: 20px; font-weight: bold; }
+        
+        .item-row { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px solid #f0f0f0; }
+        .item-info { display: flex; align-items: center; gap: 15px; }
+        .item-img { width: 60px; height: 60px; border-radius: 8px; background: #eee; object-fit: cover; }
+        
+        .totals { margin-top: 30px; text-align: right; }
+        .totals div { margin-bottom: 8px; color: #666; }
+        .totals .final { font-size: 1.5rem; font-weight: bold; color: var(--color-text); margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div style="width:30px; height:30px; background:var(--color-primary); border-radius:50%"></div>
+            Tequeños<span>Delicious</span>
+        </div>
+        <nav><ul><li><a href="perfil.html">Volver al Perfil</a></li></ul></nav>
+    </header>
+
+    <div class="detail-container">
+        <div class="order-header">
+            <div>
+                <h1 style="margin:0;">Pedido #0025</h1>
+                <p style="color:#888; margin:5px 0 0;">Realizado el: 01 Feb 2026, 10:30 AM</p>
+            </div>
+            <span class="status-badge">Pendiente</span>
+        </div>
+
+        <h3>Productos</h3>
+        
+        <div class="item-row">
+            <div class="item-info">
+                <img src="tequeno-queso.PNG" class="item-img">
+                <div>
+                    <h4 style="margin:0;">Clásicos de Queso (12u)</h4>
+                    <span style="color:#888;">x2 unidades</span>
+                </div>
+            </div>
+            <span>$10.00</span>
+        </div>
+
+        <div class="item-row">
+            <div class="item-info">
+                <img src="tequeno-chocolate.PNG" class="item-img">
+                <div>
+                    <h4 style="margin:0;">Tequeños de Chocolate</h4>
+                    <span style="color:#888;">x1 unidad</span>
+                </div>
+            </div>
+            <span>$7.00</span>
+        </div>
+
+        <div class="totals">
+            <div>Subtotal: $17.00</div>
+            <div>Envío: $3.00</div>
+            <div class="final">Total: $20.00</div>
+        </div>
+        
+        <div style="margin-top:40px; border-top:1px solid #eee; padding-top:20px;">
+            <h4>Dirección de Entrega:</h4>
+            <p style="color:#666;">Calle 5, Casa 12, Urb. Los Mangos.<br>Ref: Frente a la panadería.</p>
+        </div>
+    </div>
+</body>
+</html>

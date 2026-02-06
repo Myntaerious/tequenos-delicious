@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recuperar Contraseña</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { background: var(--color-bg); display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+        .card { background: white; padding: 40px; border-radius: 20px; width: 100%; max-width: 400px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); text-align: center; }
+        input { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+        .btn-full { width: 100%; padding: 12px; background: var(--color-secondary); color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2 style="margin-bottom:10px;">Recuperar Acceso</h2>
+        <p style="color:#666; margin-bottom:30px; font-size:0.95rem;">Ingresa tu correo y te enviaremos un enlace para restablecer tu contraseña.</p>
+        
+        <form action="login.html">
+            <input type="email" placeholder="ejemplo@correo.com" required>
+            <button type="submit" class="btn-full">Enviar Instrucciones</button>
+        </form>
+        
+        <div style="margin-top:20px;">
+            <a href="login.html" style="color:#888;">← Volver al Login</a>
+        </div>
+    </div>
+</body>
+</html>

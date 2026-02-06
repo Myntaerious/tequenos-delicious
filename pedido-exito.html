@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¡Pedido Recibido!</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { background: white; display: flex; align-items: center; justify-content: center; min-height: 100vh; text-align: center; }
+        .success-container { padding: 40px; max-width: 500px; }
+        .icon-check { font-size: 5rem; color: #28a745; margin-bottom: 20px; display: block; }
+        h1 { color: var(--color-text); margin-bottom: 10px; }
+        p { color: #666; font-size: 1.1rem; line-height: 1.6; margin-bottom: 30px; }
+        .btn-track { background: var(--color-primary); color: white; padding: 15px 30px; border-radius: 30px; font-weight: bold; font-size: 1rem; display: inline-block; }
+    </style>
+</head>
+<body>
+    <div class="success-container">
+        <span class="icon-check">✅</span>
+        <h1>¡Gracias por tu compra!</h1>
+        <p>Tu pedido <strong>#0025</strong> ha sido registrado exitosamente. Te enviaremos un correo con los detalles.</p>
+        
+        <p style="font-size:0.9rem; color:#888; margin-bottom:30px;">
+            El restaurante confirmará tu orden en breves minutos.
+        </p>
+
+        <a href="perfil.html" class="btn-track">Ver Estado del Pedido</a>
+    </div>
+</body>
+</html>

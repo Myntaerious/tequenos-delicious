@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Tequeños Delicious</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .filters-section { padding: 2rem 5%; background-color: white; border-bottom: 1px solid #eee; }
+        .search-bar { width: 100%; max-width: 500px; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 15px; font-size: 1rem; }
+        .filter-buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+        .btn-filter { padding: 8px 16px; border: 1px solid #ddd; background: white; border-radius: 20px; cursor: pointer; transition: all 0.2s; }
+        .btn-filter.active, .btn-filter:hover { background-color: var(--color-primary); color: white; border-color: var(--color-primary); }
+        .catalog-container { padding: 3rem 5%; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div style="width:30px; height:30px; background:var(--color-primary); border-radius:50%"></div>
+            Tequeños<span>Delicious</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html" style="color:var(--color-primary)">Catálogo</a></li>
+                <li><a href="login.html" class="btn-login">Ingresar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="filters-section">
+        <input type="text" class="search-bar" placeholder="¿De qué tienes antojo hoy? (Ej. Chocolate, Queso...)">
+        <div class="filter-buttons">
+            <button class="btn-filter active">Todos</button>
+            <button class="btn-filter">Tradicionales</button>
+            <button class="btn-filter">Gourmet</button>
+            <button class="btn-filter">Dulces</button>
+        </div>
+    </section>
+
+    <section class="catalog-container">
+        <div class="grid-products">
+            
+            <div class="card">
+                <div class="card-img">
+                    <a href="producto-detalle.html">
+                        <img style="width:100%; height:100%;" src="tequeno-queso.PNG" alt="Queso">
+                    </a>
+                </div>
+                <div class="card-info">
+                    <h3>Clásicos de Queso (12u)</h3>
+                    <span class="price">$5.00</span>
+                    <a href="carrito.html" class="btn-add">Agregar</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <a href="producto-detalle.html">
+                        <img style="width:100%; height:100%;" src="tequeno-guayaba.PNG" alt="Guayaba">
+                    </a>
+                </div>
+                <div class="card-info">
+                    <h3>Full Guayaba y Queso</h3>
+                    <span class="price">$6.50</span>
+                    <a href="carrito.html" class="btn-add">Agregar</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <a href="producto-detalle.html">
+                        <img style="width:100%; height:100%;" src="tequeno-chocolate.PNG" alt="Chocolate">
+                    </a>
+                </div>
+                <div class="card-info">
+                    <h3>Tequeños de Chocolate</h3>
+                    <span class="price">$7.00</span>
+                    <a href="carrito.html" class="btn-add">Agregar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

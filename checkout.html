@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finalizar Compra | Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .checkout-container { display: flex; gap: 40px; max-width: 1000px; margin: 3rem auto; padding: 0 5%; flex-wrap: wrap; }
+        .form-section { flex: 2; min-width: 300px; }
+        .summary-section { flex: 1; min-width: 250px; background: white; padding: 25px; border-radius: 15px; height: fit-content; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        
+        h2 { border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 20px; font-size: 1.5rem; }
+        
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 0.9rem; }
+        .form-group input, .form-group select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+        
+        .payment-option { border: 1px solid #ddd; padding: 15px; border-radius: 8px; margin-bottom: 10px; cursor: pointer; display: flex; align-items: center; gap: 10px; }
+        .payment-option:hover { border-color: var(--color-primary); background: #fffcf5; }
+        
+        .btn-pay { width: 100%; padding: 15px; background: var(--color-secondary); color: white; border: none; border-radius: 10px; font-size: 1.1rem; font-weight: bold; cursor: pointer; margin-top: 20px; }
+        .btn-pay:hover { background: #a82424; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><div style="width:30px; height:30px; background:var(--color-primary); border-radius:50%"></div>TequeñosDelicious</div>
+        <a href="carrito.html" style="font-weight:bold;">Volver al Carrito</a>
+    </header>
+
+    <div class="checkout-container">
+        <div class="form-section">
+            <h2>📍 Dirección de Entrega</h2>
+            <form>
+                <div class="form-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" value="Oscar Benitez">
+                </div>
+                <div class="form-group">
+                    <label>Teléfono</label>
+                    <input type="tel" value="+58 412-1234567">
+                </div>
+                <div class="form-group">
+                    <label>Dirección Exacta</label>
+                    <input type="text" placeholder="Ej. Calle 5, Casa 12, Urb. Los Mangos">
+                </div>
+                <div class="form-group">
+                    <label>Punto de Referencia</label>
+                    <input type="text" placeholder="Frente a la panadería...">
+                </div>
+
+                <h2 style="margin-top:40px;">💳 Método de Pago</h2>
+                <label class="payment-option">
+                    <input type="radio" name="pago" checked> 
+                    <span>Pago Móvil</span>
+                </label>
+                <label class="payment-option">
+                    <input type="radio" name="pago"> 
+                    <span>Zelle</span>
+                </label>
+                <label class="payment-option">
+                    <input type="radio" name="pago"> 
+                    <span>Efectivo ($)</span>
+                </label>
+            </form>
+        </div>
+
+        <div class="summary-section">
+            <h3>Resumen</h3>
+            <div style="display:flex; justify-content:space-between; margin-bottom:10px; color:#666;">
+                <span>Subtotal</span><span>$17.00</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:10px; color:#666;">
+                <span>Delivery</span><span>$3.00</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-top:15px; padding-top:15px; border-top:1px solid #eee; font-weight:bold; font-size:1.2rem;">
+                <span>Total</span><span>$20.00</span>
+            </div>
+            
+            <a href="pedido-exito.html"><button class="btn-pay">Confirmar Pedido</button></a>
+        </div>
+    </div>
+</body>
+</html>

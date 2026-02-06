@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalle Pedido #0025 | Admin</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { background-color: #f0f2f5; font-family: 'Segoe UI', sans-serif; }
+        
+        .admin-detail-container { max-width: 900px; margin: 40px auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        .header-split { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #eee; padding-bottom: 20px; margin-bottom: 30px; }
+        
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 30px; }
+        
+        .info-box h3 { margin-top: 0; color: #555; font-size: 1rem; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .info-box p { margin: 5px 0; color: #333; }
+        
+        .product-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        .product-table th { text-align: left; color: #888; padding: 10px; border-bottom: 1px solid #eee; }
+        .product-table td { padding: 15px 10px; border-bottom: 1px solid #f9f9f9; }
+        
+        .action-bar { background: #f9f9f9; padding: 20px; border-radius: 10px; display: flex; justify-content: flex-end; gap: 15px; align-items: center; }
+        
+        .btn-back { color: #666; text-decoration: none; font-weight: bold; margin-right: auto; }
+        
+        .btn-reject { background: white; border: 1px solid #dc3545; color: #dc3545; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+        .btn-confirm { background: #28a745; color: white; padding: 10px 20px; border-radius: 8px; border: none; cursor: pointer; font-weight: bold; }
+        
+        .status-badge { padding: 5px 15px; border-radius: 20px; font-weight: bold; background: #fff3cd; color: #856404; }
+    </style>
+</head>
+<body>
+
+    <div class="admin-detail-container">
+        
+        <div class="header-split">
+            <div>
+                <h1 style="margin:0;">Pedido #0025</h1>
+                <span style="color:#888;">Realizado: Hoy, 10:30 AM</span>
+            </div>
+            <div>
+                Estado: <span id="detail-status" class="status-badge">Pendiente</span>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>👤 Datos del Cliente</h3>
+                <p><strong>Nombre:</strong> Oscar Benitez</p>
+                <p><strong>Email:</strong> oscar@email.com</p>
+                <p><strong>Teléfono:</strong> +58 412-1234567</p>
+            </div>
+            <div class="info-box">
+                <h3>📍 Dirección de Entrega</h3>
+                <p>Calle 5, Casa 12, Urb. Los Mangos.</p>
+                <p><em>Punto de Ref: Frente a la panadería.</em></p>
+                <p><strong>Método de Pago:</strong> Pago Móvil</p>
+            </div>
+        </div>
+
+        <h3>🛒 Productos Solicitados</h3>
+        <table class="product-table">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Cant.</th>
+                    <th>Precio Unit.</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div style="display:flex; align-items:center; gap:10px;">
+                            <div style="width:40px; height:40px; background:#eee; border-radius:5px;"></div>
+                            Clásicos de Queso (12u)
+                        </div>
+                    </td>
+                    <td>2</td>
+                    <td>$5.00</td>
+                    <td>$10.00</td>
+                </tr>
+                <tr>
+                    <td>
+                        <div style="display:flex; align-items:center; gap:10px;">
+                            <div style="width:40px; height:40px; background:#eee; border-radius:5px;"></div>
+                            Tequeños de Chocolate
+                        </div>
+                    </td>
+                    <td>1</td>
+                    <td>$7.00</td>
+                    <td>$7.00</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr style="font-weight:bold; font-size:1.1rem;">
+                    <td colspan="3" style="text-align:right; padding-top:20px;">Total a Cobrar:</td>
+                    <td style="padding-top:20px; color:var(--color-primary);">$20.00</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="action-bar">
+            <a href="admin-ventas.html" class="btn-back">← Volver a la Lista</a>
+            
+            <button class="btn-reject" onclick="alert('Pedido Rechazado')">✖ Rechazar</button>
+            
+            <button class="btn-confirm" onclick="confirmarDesdeDetalle()">✓ Confirmar Pedido</button>
+        </div>
+
+    </div>
+
+    <script>
+        function confirmarDesdeDetalle() {
+            // Cambia visualmente el estado
+            document.getElementById('detail-status').style.backgroundColor = '#d4edda';
+            document.getElementById('detail-status').style.color = '#155724';
+            document.getElementById('detail-status').innerText = 'En Proceso';
+            
+            alert('El pedido ha sido marcado como CONFIRMADO y pasado a cocina.');
+        }
+    </script>
+
+</body>
+</html>
